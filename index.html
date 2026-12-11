@@ -273,7 +273,7 @@ body:not(.ready) .me .tip{animation-play-state:paused}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{font-size:14px;font-weight:600;padding:8px 14px;border-radius:99px;border:1px solid var(--line);transition:all .25s}
 .chips span:hover{border-color:var(--a1);color:#fff;background:var(--a1);transform:translateY(-2px)}
-.chips span.hl{border-color:var(--a1);color:var(--a1)}
+.chips span.drive-chip{border-color:var(--a1);color:var(--a1)}
 .lang{display:grid;gap:14px}
 .lang .t{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px}
 .lang .t span{color:var(--a1);font-size:14px}
@@ -710,7 +710,7 @@ $('xp').innerHTML=xp.map(([y,now,t,o,p],i)=>`<article class="xi rv"><div class="
 /* skills */
 const meters=[['Fotografi & Editing Foto','Adobe Lightroom',92],['Desain Grafis','Canva · Photoshop · CorelDRAW',90],['Administrasi & Pengarsipan','Surat, data, laporan',90],['Editing Video','CapCut · Premiere Pro',88],['Live Streaming','OBS Studio · YouTube',85],['Microsoft Office','Word · Excel · PowerPoint',85],['Konten Media Sosial','Instagram · YouTube',80]];
 $('meters').innerHTML=meters.map(([n,t,v],i)=>`<div class="meter rv" style="--d:${i*.05}s"><div class="t"><div><b>${n}</b><small>${t}</small></div><em data-to="${v}">0%</em></div><div class="b"><i data-v="${v}"></i></div></div>`).join('');
-$('soft').innerHTML=['Komunikasi','Kerja sama tim','Disiplin','Manajemen waktu','Teliti','Bertanggung jawab','Jujur & amanah','Kreatif','Cepat belajar','Pelayanan ramah','Pemecahan masalah','Inisiatif tinggi','Tahan tekanan'].map(s=>`<span>${esc(s)}</span>`).join('')+'<span class="hl">Menyetir mobil manual &amp; matic</span>';
+$('soft').innerHTML=['Komunikasi','Kerja sama tim','Disiplin','Manajemen waktu','Teliti','Bertanggung jawab','Jujur & amanah','Kreatif','Cepat belajar','Pelayanan ramah','Pemecahan masalah','Inisiatif tinggi','Tahan tekanan'].map(s=>`<span>${esc(s)}</span>`).join('')+'<span class="drive-chip">Menyetir mobil manual &amp; matic</span>';
 $('lang').innerHTML=[['Bahasa Indonesia','Aktif',5],['Bahasa Banjar','Aktif',5],['Bahasa Arab','Dasar',2]].map(([n,l,v])=>`<div><div class="t">${n}<span>${l}</span></div><div class="dots">${[1,2,3,4,5].map(k=>`<i class="${k<=v?'f':''}"></i>`).join('')}</div></div>`).join('');
 
 /* count-up */
